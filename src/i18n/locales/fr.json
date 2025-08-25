@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "services": "Services",
+    "gallery": "Galerie",
+    "contact": "Contact",
+    "call": "Appeler",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "name": "Fakhfakh Réno",
+    "tagline": "Expert en Rénovation & Plomberie",
+    "subtitle": "Transformer les Maisons Anciennes en Foyers Modernes",
+    "description": "Avec plus de 20 ans d'expertise en rénovation domiciliaire, plomberie et services d'installation, je donne vie à la maison de vos rêves avec précision et soin.",
+    "getQuote": "Obtenir un Devis Gratuit",
+    "viewWork": "Voir Nos Réalisations",
+    "scrollExplore": "Faites défiler pour explorer",
+    "sliderDescription": "Transformation Complète de Maison",
+    "sliderSubtext": "De démodé à exceptionnel - voyez la différence qu'apporte une rénovation de qualité",
+    "before": "Avant",
+    "after": "Après"
+  },
+  "about": {
+    "title": "À Propos de Mondher",
+    "subtitle": "Un maître artisan avec un engagement inébranlable vers l'excellence, transformant les maisons en foyers de rêve avec précision et soin.",
+    "story": {
+      "title": "Artisanat d'Excellence Depuis Plus de Deux Décennies",
+      "paragraph1": "Depuis le début de mon parcours dans la rénovation domiciliaire et la plomberie, je me suis consacré à maîtriser tous les aspects de la transformation des espaces de vie. Ce qui a commencé comme une passion pour l'artisanat s'est transformé en un nom de confiance dans l'industrie.",
+      "paragraph2": "Mon approche combine des techniques traditionnelles avec des innovations modernes, garantissant que chaque projet non seulement répond mais dépasse les attentes. De l'installation de plomberie complexe aux rénovations complètes de maison, je traite chaque projet comme s'il s'agissait de ma propre maison.",
+      "paragraph3": "Soucieux des détails et centré sur le client, je crois en une communication transparente tout au long de chaque phase du projet. Votre vision devient ma mission, et ensemble nous créons des espaces qui reflètent vraiment votre style de vie et vos rêves."
+    },
+    "whyChoose": "Pourquoi Choisir Mondher Fakhfakh ?",
+    "qualities": [
+      "Professionnel Certifié et Agréé",
+      "Planification et Exécution Détaillées de Projet",
+      "Matériaux et Artisanat de Haute Qualité",
+      "Prix Transparents et Communication",
+      "Achèvement de Projet dans les Délais",
+      "Support Post-Service et Garantie"
+    ],
+    "stats": {
+      "experience": {
+        "value": "20+",
+        "label": "Années d'Expérience",
+        "description": "Dédié à l'excellence dans chaque projet"
+      },
+      "clients": {
+        "value": "500+",
+        "label": "Clients Satisfaits",
+        "description": "Fait confiance par les propriétaires de la région"
+      },
+      "quality": {
+        "value": "100%",
+        "label": "Garantie Qualité",
+        "description": "Chaque projet soutenu par notre engagement"
+      },
+      "emergency": {
+        "value": "24/7",
+        "label": "Service d'Urgence",
+        "description": "Disponible quand vous en avez le plus besoin"
+      }
+    }
+  },
+  "services": {
+    "title": "Nos Services",
+    "subtitle": "Solutions complètes pour tous vos besoins de rénovation domiciliaire et de plomberie, livrées avec expertise et attention aux détails.",
+    "items": {
+      "renovation": {
+        "title": "Rénovation Complète de Maison",
+        "description": "Transformez tout votre espace de vie avec des services de rénovation complets de la planification à l'achèvement.",
+        "features": [
+          "Modifications structurelles",
+          "Design intérieur et extérieur",
+          "Optimisation de l'espace",
+          "Mises à niveau modernes"
+        ]
+      },
+      "restoration": {
+        "title": "Restauration de Maisons Anciennes",
+        "description": "Préservez le caractère tout en modernisant la fonctionnalité des propriétés patrimoniales et vintage.",
+        "features": [
+          "Préservation historique",
+          "Réparations de fondations",
+          "Matériaux authentiques",
+          "Mises à jour d'époque appropriées"
+        ]
+      },
+      "plumbing": {
+        "title": "Plomberie Professionnelle",
+        "description": "Services de plomberie experts pour l'installation, la réparation et la maintenance de tous les systèmes d'eau.",
+        "features": [
+          "Installation et réparation de tuyaux",
+          "Remplacement d'appareils",
+          "Réparations d'urgence",
+          "Maintenance de système"
+        ]
+      },
+      "water": {
+        "title": "Installation de Système d'Eau",
+        "description": "Configuration complète du système d'eau incluant filtration, chauffage et réseaux de distribution.",
+        "features": [
+          "Installation de chauffe-eau",
+          "Systèmes de filtration",
+          "Optimisation de la pression",
+          "Contrôles d'eau intelligents"
+        ]
+      },
+      "gas": {
+        "title": "Installation et Sécurité Gaz",
+        "description": "Installation et maintenance sécurisées et certifiées de conduites de gaz pour les systèmes de chauffage et de cuisson.",
+        "features": [
+          "Installation de conduites de gaz",
+          "Inspections de sécurité",
+          "Connexions d'appareils",
+          "Détection de fuites"
+        ]
+      },
+      "finishing": {
+        "title": "Finitions et Détails",
+        "description": "Services de finition premium qui ajoutent les touches finales parfaites à votre projet de rénovation.",
+        "features": [
+          "Peinture personnalisée",
+          "Installation de revêtements de sol",
+          "Garnitures et moulures",
+          "Inspections finales"
+        ]
+      }
+    },
+    "learnMore": "En Savoir Plus",
+    "cta": {
+      "title": "Prêt à Transformer Votre Maison ?",
+      "description": "Chaque projet est unique, et nous sommes là pour donner vie à votre vision. Contactez-nous pour une consultation personnalisée et un devis gratuit.",
+      "button": "Obtenez Votre Devis Gratuit Aujourd'hui"
+    }
+  },
+  "gallery": {
+    "title": "Galerie de Projets",
+    "subtitle": "Témoignez de la transformation : Voyez comment nous transformons les rêves de rénovation en réalité avec notre vitrine de projets avant et après.",
+    "categories": {
+      "all": "Tous les Projets",
+      "renovation": "Rénovations",
+      "plumbing": "Plomberie",
+      "restoration": "Restaurations"
+    },
+    "projects": {
+      "kitchen": {
+        "title": "Rénovation de Cuisine Moderne",
+        "description": "Transformation complète de cuisine avec appareils modernes et design élégant"
+      },
+      "bathroom": {
+        "title": "Installation de Salle de Bain de Luxe",
+        "description": "Salle de bain haut de gamme avec installations premium et plomberie moderne"
+      },
+      "historic": {
+        "title": "Restauration de Maison Historique",
+        "description": "Préserver le caractère tout en ajoutant une fonctionnalité moderne"
+      },
+      "living": {
+        "title": "Transformation de Salon",
+        "description": "Espace de vie à concept ouvert avec éléments de design modernes"
+      },
+      "master": {
+        "title": "Amélioration de Salle de Bain Principale",
+        "description": "Salle de bain principale type spa avec finitions de luxe"
+      },
+      "victorian": {
+        "title": "Renaissance de Maison Victorienne",
+        "description": "Donner une nouvelle vie à une maison victorienne classique"
+      }
+    }
+  },
+  "contact": {
+    "title": "Nous Contacter",
+    "subtitle": "Prêt à transformer votre espace ? Contactez-nous aujourd'hui pour une consultation gratuite et un devis personnalisé pour votre projet de rénovation.",
+    "startProject": "Commençons Votre Projet",
+    "info": {
+      "call": {
+        "title": "Appelez-Nous",
+        "value": "+216 98 537 461",
+        "description": "Disponible 24h/24 7j/7 pour les urgences"
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "value": "Envoyez-nous un Message",
+        "description": "Réponse rapide garantie"
+      },
+      "email": {
+        "title": "Email",
+        "value": "mondher@example.com",
+        "description": "Nous répondrons dans les 24 heures"
+      },
+      "location": {
+        "title": "Localisation",
+        "value": "Tunisie",
+        "description": "Desservant la grande région"
+      }
+    },
+    "quickActions": {
+      "whatsapp": "WhatsApp pour Devis Instantané",
+      "call": "Appeler pour Service d'Urgence"
+    },
+    "businessHours": {
+      "title": "Heures d'Ouverture",
+      "weekdays": "Lundi - Vendredi:",
+      "weekdaysTime": "8h00 - 18h00",
+      "saturday": "Samedi:",
+      "saturdayTime": "9h00 - 16h00",
+      "sunday": "Dimanche:",
+      "sundayTime": "Urgences Seulement",
+      "emergency": "Service d'Urgence 24h/24 7j/7 Disponible"
+    },
+    "form": {
+      "title": "Demander un Devis",
+      "name": "Nom Complet",
+      "namePlaceholder": "Votre nom complet",
+      "phone": "Numéro de Téléphone",
+      "phonePlaceholder": "Votre numéro de téléphone",
+      "email": "Adresse Email",
+      "emailPlaceholder": "votre@email.com",
+      "service": "Service Nécessaire",
+      "servicePlaceholder": "Sélectionnez un service",
+      "message": "Détails du Projet",
+      "messagePlaceholder": "Veuillez décrire votre projet, délais et exigences spécifiques...",
+      "submit": "Envoyer la Demande de Devis",
+      "sending": "Envoi en cours...",
+      "success": "Merci ! Nous vous contacterons dans les 24 heures.",
+      "error": "Une erreur s'est produite. Veuillez réessayer.",
+      "privacy": "Vos informations sont sécurisées et ne seront jamais partagées avec des tiers.",
+      "required": "*"
+    },
+    "services": [
+      "Rénovation Complète de Maison",
+      "Restauration de Maisons Anciennes",
+      "Services de Plomberie",
+      "Installation de Gaz",
+      "Installation de Système d'Eau",
+      "Réparations d'Urgence",
+      "Autre"
+    ]
+  },
+  "footer": {
+    "description": "Votre partenaire de confiance pour les services de rénovation domiciliaire, plomberie et restauration. Transformer les maisons en foyers de rêve avec plus de 20 ans d'expertise.",
+    "quickLinks": "Liens Rapides",
+    "ourServices": "Nos Services",
+    "getInTouch": "Nous Contacter",
+    "getInTouchDescription": "Prêt à commencer votre projet de rénovation ? Contactez-nous aujourd'hui pour une consultation gratuite.",
+    "getQuote": "Obtenir un Devis",
+    "followUs": "Suivez-Nous",
+    "madeWith": "© {{year}} Mondher Fakhfakh. Fait avec",
+    "inTunisia": "en Tunisie",
+    "emergency": "Urgence 24h/24 : +216 XX XXX XXX"
+  }
+}

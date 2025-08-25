@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "call": "Call",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "name": "Fakhfakh Réno",
+    "tagline": "Renovation & Plumbing Expert",
+    "subtitle": "Transforming Old Houses into Modern Homes",
+    "description": "With over 20 years of expertise in home renovation, plumbing, and installation services, I bring your dream home to life with precision and care.",
+    "getQuote": "Get Free Quote",
+    "viewWork": "View Our Work",
+    "scrollExplore": "Scroll to explore",
+    "sliderDescription": "Complete Home Transformation",
+    "sliderSubtext": "From outdated to outstanding - see the difference quality renovation makes",
+    "before": "Before",
+    "after": "After"
+  },
+  "about": {
+    "title": "About Mondher",
+    "subtitle": "A master craftsman with an unwavering commitment to excellence, transforming houses into dream homes with precision and care.",
+    "story": {
+      "title": "Crafting Excellence for Over Two Decades",
+      "paragraph1": "Since starting my journey in home renovation and plumbing, I've dedicated myself to mastering every aspect of transforming living spaces. What began as a passion for craftsmanship has evolved into a trusted name in the industry.",
+      "paragraph2": "My approach combines traditional techniques with modern innovations, ensuring that every project not only meets but exceeds expectations. From intricate plumbing installations to complete home renovations, I treat each project as if it were my own home.",
+      "paragraph3": "Detail-oriented and client-focused, I believe in transparent communication throughout every project phase. Your vision becomes my mission, and together we create spaces that truly reflect your lifestyle and dreams."
+    },
+    "whyChoose": "Why Choose Mondher Fakhfakh?",
+    "qualities": [
+      "Certified and Licensed Professional",
+      "Detailed Project Planning & Execution",
+      "High-Quality Materials & Workmanship",
+      "Transparent Pricing & Communication",
+      "On-Time Project Completion",
+      "Post-Service Support & Warranty"
+    ],
+    "stats": {
+      "experience": {
+        "value": "20+",
+        "label": "Years Experience",
+        "description": "Dedicated to excellence in every project"
+      },
+      "clients": {
+        "value": "500+",
+        "label": "Happy Clients",
+        "description": "Trusted by homeowners across the region"
+      },
+      "quality": {
+        "value": "100%",
+        "label": "Quality Guarantee",
+        "description": "Every project backed by our commitment"
+      },
+      "emergency": {
+        "value": "24/7",
+        "label": "Emergency Service",
+        "description": "Available when you need us most"
+      }
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive solutions for all your home renovation and plumbing needs, delivered with expertise and attention to detail.",
+    "items": {
+      "renovation": {
+        "title": "Complete Home Renovation",
+        "description": "Transform your entire living space with comprehensive renovation services from planning to completion.",
+        "features": [
+          "Structural modifications",
+          "Interior & exterior design",
+          "Space optimization",
+          "Modern upgrades"
+        ]
+      },
+      "restoration": {
+        "title": "Old House Restoration",
+        "description": "Preserve the character while modernizing functionality of heritage and vintage properties.",
+        "features": [
+          "Historical preservation",
+          "Foundation repairs",
+          "Authentic materials",
+          "Period-appropriate updates"
+        ]
+      },
+      "plumbing": {
+        "title": "Professional Plumbing",
+        "description": "Expert plumbing services for installation, repair, and maintenance of all water systems.",
+        "features": [
+          "Pipe installation & repair",
+          "Fixture replacement",
+          "Emergency repairs",
+          "System maintenance"
+        ]
+      },
+      "water": {
+        "title": "Water System Installation",
+        "description": "Complete water system setup including filtration, heating, and distribution networks.",
+        "features": [
+          "Water heater installation",
+          "Filtration systems",
+          "Pressure optimization",
+          "Smart water controls"
+        ]
+      },
+      "gas": {
+        "title": "Gas Installation & Safety",
+        "description": "Safe and certified gas line installation and maintenance for heating and cooking systems.",
+        "features": [
+          "Gas line installation",
+          "Safety inspections",
+          "Appliance connections",
+          "Leak detection"
+        ]
+      },
+      "finishing": {
+        "title": "Finishing & Details",
+        "description": "Premium finishing services that add the perfect final touches to your renovation project.",
+        "features": [
+          "Custom painting",
+          "Flooring installation",
+          "Trim & molding",
+          "Final inspections"
+        ]
+      }
+    },
+    "learnMore": "Learn More",
+    "cta": {
+      "title": "Ready to Transform Your Home?",
+      "description": "Every project is unique, and we're here to bring your vision to life. Get in touch for a personalized consultation and free quote.",
+      "button": "Get Your Free Quote Today"
+    }
+  },
+  "gallery": {
+    "title": "Project Gallery",
+    "subtitle": "Witness the transformation: See how we turn renovation dreams into reality with our before and after project showcase.",
+    "categories": {
+      "all": "All Projects",
+      "renovation": "Renovations",
+      "plumbing": "Plumbing",
+      "restoration": "Restorations"
+    },
+    "projects": {
+      "kitchen": {
+        "title": "Modern Kitchen Renovation",
+        "description": "Complete kitchen transformation with modern appliances and sleek design"
+      },
+      "bathroom": {
+        "title": "Luxury Bathroom Installation",
+        "description": "High-end bathroom with premium fixtures and modern plumbing"
+      },
+      "historic": {
+        "title": "Historic Home Restoration",
+        "description": "Preserving character while adding modern functionality"
+      },
+      "living": {
+        "title": "Living Room Transformation",
+        "description": "Open concept living space with modern design elements"
+      },
+      "master": {
+        "title": "Master Bathroom Upgrade",
+        "description": "Spa-like master bathroom with luxury finishes"
+      },
+      "victorian": {
+        "title": "Victorian House Revival",
+        "description": "Bringing new life to a classic Victorian home"
+      }
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Ready to transform your space? Contact us today for a free consultation and personalized quote for your renovation project.",
+    "startProject": "Let's Start Your Project",
+    "info": {
+      "call": {
+        "title": "Call Us",
+        "value": "+216 98 537 461",
+        "description": "Available 24/7 for emergencies"
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "value": "Message Us",
+        "description": "Quick response guaranteed"
+      },
+      "email": {
+        "title": "Email",
+        "value": "mondher@example.com",
+        "description": "We'll reply within 24 hours"
+      },
+      "location": {
+        "title": "Location",
+        "value": "Tunisia",
+        "description": "Serving the greater region"
+      }
+    },
+    "quickActions": {
+      "whatsapp": "WhatsApp for Instant Quote",
+      "call": "Call for Emergency Service"
+    },
+    "businessHours": {
+      "title": "Business Hours",
+      "weekdays": "Monday - Friday:",
+      "weekdaysTime": "8:00 AM - 6:00 PM",
+      "saturday": "Saturday:",
+      "saturdayTime": "9:00 AM - 4:00 PM",
+      "sunday": "Sunday:",
+      "sundayTime": "Emergency Only",
+      "emergency": "24/7 Emergency Service Available"
+    },
+    "form": {
+      "title": "Request a Quote",
+      "name": "Full Name",
+      "namePlaceholder": "Your full name",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Your phone number",
+      "email": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "service": "Service Needed",
+      "servicePlaceholder": "Select a service",
+      "message": "Project Details",
+      "messagePlaceholder": "Please describe your project, timeline, and any specific requirements...",
+      "submit": "Send Quote Request",
+      "sending": "Sending...",
+      "success": "Thank you! We'll contact you within 24 hours.",
+      "error": "Something went wrong. Please try again.",
+      "privacy": "Your information is secure and will never be shared with third parties.",
+      "required": "*"
+    },
+    "services": [
+      "Complete Home Renovation",
+      "Old House Restoration",
+      "Plumbing Services",
+      "Gas Installation",
+      "Water System Installation",
+      "Emergency Repairs",
+      "Other"
+    ]
+  },
+  "footer": {
+    "description": "Your trusted partner for home renovation, plumbing, and restoration services. Transforming houses into dream homes with 20+ years of expertise.",
+    "quickLinks": "Quick Links",
+    "ourServices": "Our Services",
+    "getInTouch": "Get In Touch",
+    "getInTouchDescription": "Ready to start your renovation project? Contact us today for a free consultation.",
+    "getQuote": "Get Quote",
+    "followUs": "Follow Us",
+    "madeWith": "© {{year}} Mondher Fakhfakh. Made with",
+    "inTunisia": "in Tunisia",
+    "emergency": "24/7 Emergency: +216 XX XXX XXX"
+  }
+}

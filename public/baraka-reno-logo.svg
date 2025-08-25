@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#000000"/>
+  
+  <!-- House outline with plumbing -->
+  <g transform="translate(75, 50)">
+    <!-- House roof -->
+    <path d="M 125 70 L 50 130 L 200 130 Z" fill="#5B9BD5" stroke="#5B9BD5" stroke-width="8" stroke-linejoin="round"/>
+    
+    <!-- House walls -->
+    <rect x="60" y="130" width="130" height="80" fill="none" stroke="#5B9BD5" stroke-width="8"/>
+    
+    <!-- Chimney -->
+    <rect x="170" y="90" width="20" height="50" fill="#5B9BD5"/>
+    
+    <!-- Faucet -->
+    <g transform="translate(90, 150)">
+      <!-- Faucet body -->
+      <rect x="0" y="0" width="40" height="15" rx="7" fill="#5B9BD5"/>
+      <!-- Faucet spout -->
+      <path d="M 40 7 Q 55 7 55 20 Q 55 30 45 30 L 35 30" fill="none" stroke="#5B9BD5" stroke-width="6" stroke-linecap="round"/>
+      <!-- Faucet handle -->
+      <rect x="15" y="-8" width="10" height="8" rx="2" fill="#5B9BD5"/>
+      <!-- Water drop -->
+      <circle cx="45" cy="40" r="4" fill="#5B9BD5"/>
+    </g>
+    
+    <!-- Pipe -->
+    <g transform="translate(130, 160)">
+      <!-- Vertical pipe -->
+      <rect x="0" y="0" width="6" height="30" fill="#5B9BD5"/>
+      <!-- Horizontal pipe -->
+      <rect x="0" y="30" width="30" height="6" fill="#5B9BD5"/>
+      <!-- Pipe joint -->
+      <circle cx="30" cy="33" r="5" fill="none" stroke="#5B9BD5" stroke-width="3"/>
+    </g>
+  </g>
+  
+  <!-- BARAKA text -->
+  <g transform="translate(50, 250)">
+    <text x="150" y="0" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#666666" stroke="#999999" stroke-width="2">BARAKA</text>
+  </g>
+  
+  <!-- RÉNO text -->
+  <g transform="translate(50, 320)">
+    <text x="150" y="0" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#666666" stroke="#999999" stroke-width="2">RÉNO</text>
+  </g>
+</svg>
